@@ -1,0 +1,12 @@
+# Los datos del curso NO se suben (regla del examen)
+*.csv
+*.zip
+base_E3/
+datos/
+salida/
+salida*/
+# Archivos de R y del sistema
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
